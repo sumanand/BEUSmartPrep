@@ -77,7 +77,7 @@ print('Available branches:', list(data.keys()))
 ## Author
 
 **Suman Anand**
-- LinkedIn: [linkedin.com/in/suman-anand-dev](https://www.linkedin.com/in/suman-anand-dev/)
+- LinkedIn: [linkedin.com/in/suman-beuwallah](https://www.linkedin.com/in/suman-beuwallah/)
 - GitHub: [github.com/sumanand](https://github.com/sumanand)
 - Email: [sumanshk13@gmail.com](mailto:sumanshk13@gmail.com)
 
